@@ -1,0 +1,14 @@
+ip,country,ports,org,hostnames,classification,gn_name
+185.199.108.153,United States,[21],Simulated Org,['host-185-199-108-153.example.com'],benign,Benign scanner
+185.220.101.3,France,[22],Simulated Org,['host-185-220-101-3.example.com'],targeted,Targeted attacker
+192.0.2.45,France,[443],Simulated Org,['host-192-0-2-45.example.com'],benign,Benign scanner
+198.51.100.23,United States,"[22, 2222]",Simulated Org,['host-198-51-100-23.example.com'],benign,Benign scanner
+203.0.113.10,United States,[21],Simulated Org,['host-203-0-113-10.example.com'],targeted,Targeted attacker
+203.0.113.77,India,"[22, 2222]",Simulated Org,['host-203-0-113-77.example.com'],targeted,Targeted attacker
+23.227.38.32,United States,"[80, 8080]",Simulated Org,['host-23-227-38-32.example.com'],targeted,Targeted attacker
+34.102.136.180,France,[22],Simulated Org,['host-34-102-136-180.example.com'],malicious,Malware
+45.77.23.11,France,"[22, 2222]",Simulated Org,['host-45-77-23-11.example.com'],unknown,Unknown/Unclassified
+5.79.70.9,United States,[21],Simulated Org,['host-5-79-70-9.example.com'],unknown,Unknown/Unclassified
+8.8.8.8,Germany,[443],Simulated Org,['host-8-8-8-8.example.com'],targeted,Targeted attacker
+91.198.174.192,France,"[22, 2222]",Simulated Org,['host-91-198-174-192.example.com'],targeted,Targeted attacker
+93.184.216.34,Unknown,[443],Simulated Org,['host-93-184-216-34.example.com'],malicious,Malware

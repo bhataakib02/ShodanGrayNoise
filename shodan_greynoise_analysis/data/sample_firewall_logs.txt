@@ -1,0 +1,12 @@
+Oct 17 10:12:33 firewall DROP IN=eth0 OUT= MAC=... SRC=192.0.2.45 DST=203.0.113.10 LEN=60
+Oct 17 10:12:34 firewall ACCEPT IN=eth0 OUT= MAC=... SRC=198.51.100.23 DST=203.0.113.10 LEN=60
+Oct 17 11:00:01 cowrie[1234]: login attempt for 'root' from 203.0.113.77
+Oct 17 11:01:12 cowrie[1234]: connection from 45.77.23.11 port 22
+Oct 17 12:22:45 firewall DROP IN=eth0 OUT= MAC=... SRC=5.79.70.9 DST=203.0.113.10 LEN=60
+Oct 17 12:33:01 firewall DROP IN=eth0 OUT= MAC=... SRC=185.220.101.3 DST=203.0.113.10 LEN=60
+Oct 17 13:00:00 cowrie[1234]: connection from 34.102.136.180 port 22
+Oct 17 13:15:01 firewall DROP IN=eth0 OUT= MAC=... SRC=185.199.108.153 DST=203.0.113.10 LEN=60
+Oct 17 14:05:05 cowrie[1234]: login attempt for 'admin' from 93.184.216.34
+Oct 17 15:45:10 firewall DROP IN=eth0 OUT= MAC=... SRC=91.198.174.192 DST=203.0.113.10 LEN=60
+Oct 17 16:30:22 firewall DROP IN=eth0 OUT= MAC=... SRC=23.227.38.32 DST=203.0.113.10 LEN=60
+Oct 17 18:00:00 cowrie[1234]: connection from 8.8.8.8 port 22

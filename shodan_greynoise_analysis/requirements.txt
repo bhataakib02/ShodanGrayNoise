@@ -1,0 +1,4 @@
+pandas
+matplotlib
+reportlab
+# Optional (for real use): shodan, greynoise-sdk, requests
